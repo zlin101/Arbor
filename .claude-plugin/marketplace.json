@@ -5,7 +5,7 @@
     "name": "zlin101",
     "url": "https://github.com/zlin101"
   },
-  "description": "Arbor — personal agent plugin kit. dual-review-loop (bounded dual-review convergence loop) and pstack (vendored from cursor/plugins).",
+  "description": "Arbor — personal agent plugin kit. dual-review-loop (bounded dual-review convergence loop), pstack (vendored from cursor/plugins), and reconciliation (independent acceptance / recon).",
   "plugins": [
     {
       "name": "dual-review-loop",
@@ -30,6 +30,19 @@
         "principles",
         "subagents",
         "vendored"
+      ]
+    },
+    {
+      "name": "reconciliation",
+      "displayName": "Reconciliation",
+      "description": "Independent acceptance (recon): a Builder hands off with task reference, exact scope, reproducible evidence, and side-effect boundaries; an independent Verifier re-checks the real artifact and issues PASS / FAIL / BLOCKED. The agent that made a change never signs its own PASS.",
+      "source": "./plugins/reconciliation",
+      "category": "Developer Tools",
+      "keywords": [
+        "reconciliation",
+        "acceptance",
+        "verification",
+        "handoff"
       ]
     }
   ]

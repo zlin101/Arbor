@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "reconciliation",
+  "version": "0.1.0",
+  "description": "Recon workflow for independent acceptance: Builder handoff contract + independent Verifier check (scope, reproducibility, upstream gates) issuing PASS / FAIL / BLOCKED. The agent that made a change never signs its own PASS.",
+  "author": {
+    "name": "zlin101",
+    "url": "https://github.com/zlin101"
+  },
+  "homepage": "https://github.com/zlin101/Arbor",
+  "license": "MIT",
+  "keywords": [
+    "reconciliation",
+    "acceptance",
+    "verification",
+    "handoff"
+  ]
+}

@@ -2,8 +2,8 @@
   "name": "@zlin101/arbor",
   "version": "0.2.0",
   "private": true,
-  "description": "Arbor — personal agent plugin kit. Pi package exposing the dual-review-loop and pstack skills.",
+  "description": "Arbor — personal agent plugin kit. Pi package exposing the dual-review-loop, pstack, and reconciliation skills.",
   "pi": {
-    "skills": ["./plugins/dual-review-loop/skills", "./plugins/pstack/skills"]
+    "skills": ["./plugins/dual-review-loop/skills", "./plugins/pstack/skills", "./plugins/reconciliation/skills"]
   }
 }

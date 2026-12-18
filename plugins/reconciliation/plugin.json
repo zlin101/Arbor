@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "reconciliation",
+  "version": "0.1.0",
+  "description": "General-purpose reconciliation (recon) workflow: a Builder hands off with task reference, exact scope, reproducible evidence, and side-effect boundaries; an independent Verifier re-checks the real artifact and issues PASS / FAIL / BLOCKED. The agent that made a change never signs its own PASS.",
+  "author": {
+    "name": "zlin101"
+  },
+  "homepage": "https://github.com/zlin101/Arbor",
+  "repository": "https://github.com/zlin101/Arbor",
+  "license": "MIT",
+  "keywords": [
+    "reconciliation",
+    "acceptance",
+    "verification",
+    "handoff"
+  ]
+}
