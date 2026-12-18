@@ -33,6 +33,7 @@ pi install git:github.com/zlin101/Arbor
 Pi 按根目录 `package.json` 的 `pi.skills` 声明加载 `plugins/dual-review-loop/skills/` 下的三个 skill（`dual-review-loop` / `dual-review-correctness` / `dual-review-structure`）与 `plugins/pstack/skills/` 下的全部 skill，个人级安装、任意项目可用。
 
 - 验证：`pi list` 应出现 `git:github.com/zlin101/Arbor`；会话内 `/skill:dual-review-loop` 可显式触发
+- pstack：60 个 skill 已装，其中 `setup-pstack` 会自动出现在提示词里；其余 59 个上游标了 `disable-model-invocation: true`（Cursor 习音），pi 不自动列出但用 `/skill:poteto-mode`、`/skill:why`、`/skill:how` 等显式触发完全可用（保留上游原文不改，避免改动逐字副本）
 - reviewer 子代理并行审查依赖 pi-subagents，建议一并安装：`pi install npm:pi-subagents`
 - 更新：`pi update --extensions`（如需钉住版本，先打 git tag 再 `pi install git:github.com/zlin101/Arbor@<tag>`）
 - 移除：`pi remove git:github.com/zlin101/Arbor`
