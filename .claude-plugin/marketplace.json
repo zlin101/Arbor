@@ -5,7 +5,7 @@
     "name": "zlin101",
     "url": "https://github.com/zlin101"
   },
-  "description": "Arbor — personal agent plugin kit. First plugin: dual-review-loop, a bounded dual-review convergence loop for code changes.",
+  "description": "Arbor — personal agent plugin kit. dual-review-loop (bounded dual-review convergence loop) and pstack (vendored from cursor/plugins).",
   "plugins": [
     {
       "name": "dual-review-loop",
@@ -17,6 +17,19 @@
         "code-review",
         "convergence-loop",
         "subagents"
+      ]
+    },
+    {
+      "name": "pstack",
+      "displayName": "pstack",
+      "description": "Vendored from cursor/plugins pstack v0.15.51 (by Lauren Tan / poteto, MIT). Rigorous agent workflows you can parallelize with confidence: poteto-mode playbooks, engineering principles, review and investigation skills. Unmodified upstream copy — see plugins/pstack/VENDOR_NOTICE.md.",
+      "source": "./plugins/pstack",
+      "category": "Developer Tools",
+      "keywords": [
+        "workflow",
+        "principles",
+        "subagents",
+        "vendored"
       ]
     }
   ]
